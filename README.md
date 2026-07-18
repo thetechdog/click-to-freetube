@@ -1,4 +1,4 @@
-# Click to Freetube
+# Click to FreeTube
 A very simple Firefox extension that opens the current YouTube video or short in FreeTube while only asking for a minimal set of permissions.  
 # Why?
 Weaker hardware can struggle to play videos on YouTube properly, as the site itself can be pretty heavy.  
