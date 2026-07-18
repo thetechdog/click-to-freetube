@@ -5,6 +5,7 @@ browser.action.onClicked.addListener((tab) => {
     browser.tabs.update(tab.id, { url: freeTubeUrl });
     browser.notifications.create({
       type: "basic",
+      iconUrl: "icons/c2ft.png",
       title: "Click to Freetube - Video launched",
       message: "The video " + tab.url + " has been launched in FreeTube.",
     });
