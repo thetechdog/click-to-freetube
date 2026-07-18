@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "Click to FreeTube",
+  "description": "Simple extension that opens the current YouTube video/short in FreeTube.",
+  "version": "1.0",
+  "developer": {
+    "name": "Andrei Ionel (thetechdog)",
+    "url": "https://github.com/thetechdog/click-to-freetube/"
+  },
+  "permissions": ["activeTab", "notifications"],
+  
+  "action": {
+    "default_icon": {
+      "32": "icons/c2ft.png"
+    },
+    "default_title": "Click to watch in FreeTube"
+  },
+
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "click2freetube@thetechdog",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+  
+  "icons": {
+    "32": "icons/c2ft.png",
+    "64": "icons/c2ft.png"
+  },
+  
+  "background": {
+    "scripts": ["extension.js"]
+  }
+}
